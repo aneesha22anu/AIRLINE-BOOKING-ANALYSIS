@@ -1,17 +1,17 @@
 # AIRLINE-BOOKING-ANALYSIS
 
-**Understanding Airline Booking Revenue Analysis
+##Understanding Airline Booking Revenue Analysis
 
 Airline Booking Revenue Analysis helps an airline understand how much money it earns from ticket bookings and additional services, which booking channels generate the most revenue, and which routes and passenger groups contribute the most to its business.
 
 ## 🎯 Project Objective
 
--ANALYZE TICKET REVENUE-
--UNDERSTAND BOOKING PATTERNS
--IDENTIFY HIGH PERFORMING ROUTES
--EVALUATE ANCILLARY REVENUE
--UNDERSTAND CUSTOMER PREFERENCES
--DEVELOP BUSINESS RECOMMENDATIONS
+   -ANALYZE TICKET REVENUE-
+   -UNDERSTAND BOOKING PATTERNS
+   -IDENTIFY HIGH PERFORMING ROUTES
+  -EVALUATE ANCILLARY REVENUE
+  -UNDERSTAND CUSTOMER PREFERENCES
+  -DEVELOP BUSINESS RECOMMENDATIONS
 
 ---
 
