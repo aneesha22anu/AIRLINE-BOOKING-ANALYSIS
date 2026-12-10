@@ -40,4 +40,13 @@ Airline Booking Revenue Analysis helps an airline understand how much money it e
 - Business Intelligence
 - Business Insights
 
+  # Insight & RECOMMENDATION
+
+  - “ The dashboard compares airline revenue, passenger demand, sales channels, flight routes, and ancillary service purchases. It helps identify the strongest sales channel, busiest routes, most popular trip type, and most frequently purchased ancillary service. Booking-day and flight-duration analysis can also help the airline understand passenger behavior and identify opportunities to improve revenue.”
+- IMPROVE THE BEST PERFORMING SALES CHANNEL
+- PROMOTE HIGH DEMAND ROUTES
+- INCREASE ANCILLARY SALES
+- TARGET TRIP TYPE EFFECTIVELY
+- MONITOR PERFORMANCE DAILY
+
 
